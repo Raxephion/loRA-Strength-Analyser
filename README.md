@@ -6,7 +6,7 @@ A Python script to analyze images generated using a LoRA (Low-Rank Adaptation) m
 
 *(Note: Gradio webUI coming soon)*
 
-### 🧠 1. Structural Similarity Index (SSIM)
+###  1. Structural Similarity Index (SSIM)
 
 SSIM measures the similarity between two images in terms of:
 
@@ -32,7 +32,7 @@ Where:
 *   SSIM ≈ 1.0 → Very similar (minimal LoRA effect)
 *   SSIM ≪ 1.0 → Significant difference (strong LoRA effect)
 
-### 🔍 2. BRISQUE (Blind/Referenceless Image Spatial Quality Evaluator)
+###  2. BRISQUE (Blind/Referenceless Image Spatial Quality Evaluator)
 
 BRISQUE estimates the perceptual quality of an image without needing a reference. It uses machine learning and natural scene statistics to assess artifacts and distortions.
 
@@ -47,7 +47,7 @@ BRISQUE estimates the perceptual quality of an image without needing a reference
 *   Lower score → Better image quality
 *   Higher score → More visible artifacts, noise, or degradation
 
-## 🎯 Goal
+##  Goal
 
 By analyzing both:
 
